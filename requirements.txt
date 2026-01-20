@@ -1,0 +1,8 @@
+python-dotenv
+rich
+fastmcp
+beautifulsoup4
+requests
+google-adk
+google-generativeai
+google-cloud-aiplatform
